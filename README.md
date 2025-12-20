@@ -89,10 +89,13 @@ Expected output:
 
 ## 📸 Screenshots
 
-> Add screenshots after running the application and pipeline
+<img width="1746" height="770" alt="app-running" src="https://github.com/user-attachments/assets/226383d6-5794-41d9-b338-52a93d880132" />
 
-* Application running
+
+
 * Docker containers active
+* <img width="1490" height="355" alt="docker-running" src="https://github.com/user-attachments/assets/a0c903c9-30f6-45e2-be24-91a05cb813d1" />
+
 * Jenkins pipeline success
 
 ---
@@ -102,9 +105,5 @@ Expected output:
 * Successfully implemented a two-tier architecture
 * Verified database connectivity between containers
 * Automated deployment using Jenkins CI/CD pipeline
-* Production-ready DevOps project for portfolio
-
 ---
-
 ⭐ **Built by Rabiya Akram** 
-# FlaskDockNexus
